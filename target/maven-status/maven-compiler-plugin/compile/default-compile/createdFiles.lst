@@ -1,1 +1,11 @@
+br\com\fiap\ex_semana3\mapper\ProdutoMapper.class
+br\com\fiap\ex_semana3\exceptions\ResourceNotFoundException.class
 br\com\fiap\ex_semana3\ExSemana3Application.class
+br\com\fiap\ex_semana3\dto\ProdutoRequest.class
+br\com\fiap\ex_semana3\configurations\GlobalExceptionHandler.class
+br\com\fiap\ex_semana3\dto\ErrorResponse.class
+br\com\fiap\ex_semana3\model\Produto.class
+br\com\fiap\ex_semana3\repository\ProdutoRepository.class
+br\com\fiap\ex_semana3\service\ProdutoService.class
+br\com\fiap\ex_semana3\controller\ProdutoController.class
+br\com\fiap\ex_semana3\dto\ProdutoResponse.class
